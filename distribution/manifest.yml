@@ -32,7 +32,14 @@ articles:
     blog_slug: snowflake-data-company-ai-moment
     title_zh: "Snowflake 的 AI 标签终于贴牢了，数据公司的底蕴也终于在 AI 浪潮下凸显了"
     title_en: "Snowflake's AI Label Finally Sticks — and Its Data-Company Roots Finally Shine in the AI Era"
-    channels: {}
+    channels:
+      zhihu: "https://zhuanlan.zhihu.com/p/2056344336921633062"
+      csdn: "https://blog.csdn.net/MatrixOrigin/article/details/162551494"
+      modb: "https://www.modb.pro/db/2072929762478223360"
+      infoq: "https://xie.infoq.cn/article/bf522fa3f6ce30901556df11c"
+      51cto: "https://blog.51cto.com/u_17650108/14735354"
+      segmentfault: "https://segmentfault.com/a/1190000047959928"
+      oschina: "https://my.oschina.net/u/5472636/blog/19716162"
 
   - key: git4data-part1-data-at-scale
     issue: 22
@@ -47,3 +54,32 @@ articles:
     title_zh: "当简历筛选不再靠“人肉海选”，MOI 如何把招聘初筛变成一条完整智能链路"
     title_en: "When CV Screening No Longer Means Reading Stacks by Hand: How MOI Turns First-Pass Screening into One Complete Intelligent Pipeline"
     channels: {}
+
+  - key: care-2026-award
+    issue: 33
+    blog_slug: care-2026-award
+    title_zh: "CARE 2026 获奖"
+    title_en: "CARE 2026 Award"
+    channels:
+      zhihu: "https://zhuanlan.zhihu.com/p/2056425009728451831"
+      csdn: "https://blog.csdn.net/MatrixOrigin/article/details/162556989"
+      modb: "https://www.modb.pro/db/2072973175571443712"
+      oschina: "https://my.oschina.net/u/5472636/blog/19716286"
+      infoq: "https://xie.infoq.cn/article/77af94217241886ab23476897"
+      51cto: "https://blog.51cto.com/u_17650108/14735584"
+      segmentfault: "https://segmentfault.com/a/1190000047961896"
+
+  - key: git4data-part7-write-audit-publish
+    issue: 41
+    blog_slug: git4data-part7-write-audit-publish
+    title_zh: "MatrixOne Git4Data 技术详解（七）·数据运维实践篇：Write-Audit-Publish——给 ETL 流水线装一道发布门禁"
+    title_en: "MatrixOne Git4Data Deep Dive (Part 7): Write-Audit-Publish for ETL Pipelines"
+    channels:
+      wechat: "https://mp.weixin.qq.com/s/CSkNyMQo2eK9ANLkSEWf1g"
+      zhihu: "https://zhuanlan.zhihu.com/p/2057520932487533254"
+      csdn: "https://blog.csdn.net/MatrixOrigin/article/details/162640102"
+      modb: "https://www.modb.pro/db/2074071018625900544"
+      oschina: "https://my.oschina.net/u/5472636/blog/19717520"
+      infoq: "https://xie.infoq.cn/article/b0fbafb7c7f17f2bea61c8108"
+      segmentfault: "https://segmentfault.com/a/1190000047981106"
+      51cto: "http://blog.51cto.com/u_17650108/14742419"
